@@ -6,6 +6,7 @@ import com.pm.patientservice.dto.PatientResponseDTO;
 import com.pm.patientservice.dto.UpdatePatientDTO;
 import com.pm.patientservice.service.PatientService;
 import com.pm.patientservice.util.ApiResponseUtil;
+import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
@@ -25,6 +26,7 @@ public class PatientController {
     }
 
     @GetMapping
+    @Operation(summary = "Get all patients", description = "Get all patients")
     public ResponseEntity<ApiResponse<List<PatientResponseDTO>>> getAllPatients() {
         List<PatientResponseDTO> patients = patientService.getAll();
 
