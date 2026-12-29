@@ -7,7 +7,7 @@ COPY pom.xml .
 ## cache dependency installation
 RUN mvn dependency:go-offline -B
 
-copy src ./src
+COPY src ./src
 
 RUN mvn clean package
 
