@@ -1,0 +1,6 @@
+services:
+  billing-service:
+    build: .
+    ports:
+      - "4001:4001"
+      - "9001:9001"
